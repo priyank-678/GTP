@@ -60,6 +60,7 @@ function initSocketServer(httpServer) {
             content: messagePayload.content,
             file: messagePayload.file || false,
             fileUrl: uploadedFileUrl,
+            fileType: messagePayload.fileType,
             role: "user",
           }),
           generateVector(messagePayload.content),
